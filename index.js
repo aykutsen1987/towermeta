@@ -1,4 +1,4 @@
-// Tower Meta Game - online sunucu (oda yonetimi + mesaj aktarimi)
+// TowerMeta Game - online sunucu (oda yonetimi + mesaj aktarimi)
 // Sunucu oyunu simule ETMEZ: oda/slot/renk/nick durumunu tutar, kurucunun (host) mesajlarini herkese,
 // istemcilerin komutlarini kurucuya iletir. Bu sayede 512 MB ucretsiz Render planinda cok az kaynak kullanir.
 const http = require('http');
@@ -110,4 +110,4 @@ wss.on('connection', (ws) => {
   ws.on('error', () => {});
 });
 
-server.listen(PORT, () => console.log(`Tower Meta server listening on :${PORT}`));
+server.listen(PORT, () => console.log(`TowerMeta Game server listening on :${PORT}`));

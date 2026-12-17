@@ -1,7 +1,7 @@
 {
-  "name": "tower-meta-server",
+  "name": "towermeta-server",
   "version": "1.0.0",
-  "description": "Tower Meta Game - online room / relay server (WebSocket)",
+  "description": "TowerMeta Game - online room / relay server (WebSocket)",
   "main": "index.js",
   "scripts": { "start": "node index.js" },
   "engines": { "node": ">=18" },

@@ -1,7 +1,7 @@
 # Render Blueprint: GitHub'a yukledikten sonra "New > Blueprint" ile bu dosyayi secin.
 services:
   - type: web
-    name: tower-meta-server
+    name: towermeta   # adres: towermeta.onrender.com (Net.cs ile ayni)
     runtime: node
     plan: free
     rootDir: server
